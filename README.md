@@ -102,11 +102,10 @@
 - 数据备份
 - 系统监控
 
-![输入图片说明](%E8%AE%BE%E5%A4%87%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%8E%B0%E5%9C%BA1.jpg)
-![输入图片说明](%E5%B7%A5%E5%8D%95%E6%BC%94%E7%A4%BA.png)
-![输入图片说明](%E5%B7%A5%E5%8D%95%E6%BC%94%E7%A4%BA1.png)
-![输入图片说明](%E5%B7%A5%E6%97%B6%E6%95%88%E7%8E%87%E7%BB%9F%E8%AE%A1.png)
-![输入图片说明](%E5%9C%A8%E7%BA%BF%E5%91%98%E5%B7%A5%E6%88%AA%E5%9B%BE.png)
+![输入图片说明](https://gitee.com/plunderu/workshop-repair-system/raw/master/%E8%AE%BE%E5%A4%87%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%8E%B0%E5%9C%BA1.jpg)
+![输入图片说明](https://gitee.com/plunderu/workshop-repair-system/raw/master/%E5%B7%A5%E5%8D%95%E6%BC%94%E7%A4%BA.png)
+![输入图片说明](https://gitee.com/plunderu/workshop-repair-system/raw/master/%E5%B7%A5%E5%8D%95%E6%BC%94%E7%A4%BA1.png)
+![输入图片说明]([%E5%9C%A8%E7%BA%BF%E5%91%98%E5%B7%A5%E6%88%AA%E5%9B%BE.png](https://gitee.com/plunderu/workshop-repair-system/raw/master/%E5%B7%A5%E6%97%B6%E6%95%88%E7%8E%87%E7%BB%9F%E8%AE%A1.png))
 
 ## 📊 功能亮点
 
@@ -165,7 +164,7 @@
 
 如果您对本项目感兴趣，或有任何疑问，欢迎联系我：
 
-![输入图片说明](8e19f5d6fa307861cac7a82dc5454dae.jpg)
+![添加我的微信](https://gitee.com/plunderu/workshop-repair-system/raw/master/8e19f5d6fa307861cac7a82dc5454dae.jpg)
 - **邮箱**：plunderu@gmail.com
 
 ## 💰 购买说明
